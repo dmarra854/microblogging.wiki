@@ -31,7 +31,7 @@ La arquitectura promueve separación de responsabilidades, facilidad para realiz
 
 ### 2. Seguimiento de Usuarios
 
-- Los usuarios pueden seguir y dejar de seguir a otros usuarios.
+- Los usuarios pueden seguir a otros usuarios.
 - Las relaciones de seguimiento se almacenan y gestionan para componer la línea de tiempo.
 
 ### 3. Línea de Tiempo
@@ -59,7 +59,7 @@ La arquitectura promueve separación de responsabilidades, facilidad para realiz
 
    - Tener instalado Java 21 o superior.
    - Tener PostgreSQL o la base de datos relacional que se use configurada.
-   - Tener Redis corriendo para la caché (opcional pero recomendado).
+   - Tener Redis corriendo para la caché.
 
 2. **Construir:**
 
